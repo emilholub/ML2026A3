@@ -1,0 +1,1 @@
+TU Delft MSc Geomatics 2026 GEO5017 Machine Learning for the Built Environment - A3/Final Project Waste Detection in the Built Environment. Contributors: Arda Baysal - 5484987, Moritz Cermann - 6562906, Emil Houb - 6550940, Marta Żołnowska - 6583725
