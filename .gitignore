@@ -209,3 +209,6 @@ __marimo__/
 .venv/
 __pycache__/
 *.pyc
+/UrbanWaste-images-10k-right.zip
+/Archive.zip
+/labels_year_2016/
