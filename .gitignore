@@ -212,3 +212,8 @@ __pycache__/
 /UrbanWaste-images-10k-right.zip
 /Archive.zip
 /labels_year_2016/
+/contains_waste/contains_waste_validation.zip
+/contains_waste/contains_waste_train.zip
+/dataset.zip
+/annotations_validation_final.xml
+/annotations_train_final.xml
